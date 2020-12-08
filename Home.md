@@ -9,10 +9,15 @@ Each symbol is set up in a similar way to a rectangle; it has a width and height
 
 Derived classes can easily optionally expose extra controls that make controlling the symbol's shape and parameters more intuitive. For example, a simple "thick line" symbol would be a basic rectangle but could include the ability to set its position and rotation based of start and end control points. Another example would be allowing a circle or ellipse symbol to be sized by its radius/radii.
 
-The main base class, Symbol, is all that is required. It provides all the of the base code to use. However, two other "base" classes are provided: PlainSymbol and FullSymbol. These are derived from Symbol but include some specific features. PlainSymbol simply adds setting and getting of the symbol's (single) colour. This is perfect for single colour symbols. FullSymbol adds ability to set a palette of multiple colours, allowing each point to use any one of these colours. This allows a single symbol to be multi-coloured.
+The main base class, [[Symbol|Symbol]], is all that is required. It provides all the of the base code to use. However, two other "base" classes are provided: PlainSymbol and FullSymbol. These are derived from [[Symbol|Symbol]] but include some specific features. PlainSymbol simply adds setting and getting of the symbol's (single) colour. This is perfect for single colour symbols. FullSymbol adds ability to set a palette of multiple colours, allowing each point to use any one of these colours. This allows a single symbol to be multi-coloured.
 
 ## IMPORTANT
 Before using, make sure you first read: [[Setup|Setup]]
+
+## Base Classes
+- [[Symbol|Symbol]]
+- PlainSymbol
+- FullSymbol
 
 ## Provided Symbol Groups
 - _still to come..._
