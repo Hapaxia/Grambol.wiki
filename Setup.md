@@ -11,7 +11,7 @@ e.g. `gr::PlainSymbol`
 However, it's possible that there may be other libraries that use this namespace so, to avoid clashes, you can do the following:
 
 1. use `#define GRAMBOL_NO_NAMESPACE_SHORTCUT` before including any Grambol headers, and
-2. use the full namespace e.g. `grambol::Line`
+2. use the full namespace e.g. `grambol::PlainSymbol`
 
 Note: you can use the full namespace even if you are having no problems with naming clashes and have not done step 1, if you would prefer to do so.
 
