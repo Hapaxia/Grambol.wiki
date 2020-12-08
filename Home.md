@@ -11,6 +11,9 @@ Derived classes can easily optionally expose extra controls that make controllin
 
 The main base class, Symbol, is all that is required. It provides all the of the base code to use. However, two other "base" classes are provided: PlainSymbol and FullSymbol. These are derived from Symbol but include some specific features. PlainSymbol simply adds setting and getting of the symbol's (single) colour. This is perfect for single colour symbols. FullSymbol adds ability to set a palette of multiple colours, allowing each point to use any one of these colours. This allows a single symbol to be multi-coloured.
 
+## IMPORTANT
+Before using, make sure you first read: [[Setup|Setup]]
+
 ## Provided Symbol Groups
 - _still to come..._
 
