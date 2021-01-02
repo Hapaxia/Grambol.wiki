@@ -1,6 +1,6 @@
 # Grambol
 
-![Grambol](https://i.imgur.com/9JlxhLD.png)
+![Grambol](https://i.imgur.com/WGNwz2J.png)
 
 ## Introduction
 Grambol is a system for Programmable Symbols for use with [SFML]. That is, they become "vector" graphics similar to "clip-art".
