@@ -8,7 +8,7 @@ All are [[Plain Symbol|PlainSymbol]]s so they have a single-colour that can be c
 > All symbols in this group are **transparency-compatible** - no overlapping triangles.
 
 # List of Symbols
-- [Rectangle](#rectangle)
+- [Rectangle](#rectangle)  
 Simple solid rectangle.
 - [Frame](#frame)  
 Simple hollow rectangle.
