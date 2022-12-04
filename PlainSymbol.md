@@ -44,7 +44,7 @@ Then we should set its initial size (for example, 100x100):
 Then, we should probably set its colour (which takes an [sf::Color]) unless we want it to stay its default black colour (for example, to cyan):  
 `newSymbol.setColor(sf::Color::Cyan);`
 
-And then, since **PlainSymbol** is derived from **Symbol** and that is derived from SFML's [sf::Transformable] class, we can perform any usual SFML transformations (for example, playing its top-left corner at (50, 50):  
+And then, since **PlainSymbol** is derived from **Symbol** and that is derived from SFML's [sf::Transformable] class, we can perform any usual SFML transformations (for example, placing its top-left corner at (50, 50):  
 `newSymbol.setPosition({ 50.f, 50.f });`
 
 The only thing left to do is to draw it. Since **PlainSymbol** is derived from **Symbol** and that is also derived from SFML's [sf::Drawable] class, this is simple and is done in the usual SFML way:  
