@@ -22,7 +22,8 @@ Before using, make sure you first read: [[Setup|Setup]]
 - [[FullSymbol|FullSymbol]]
 
 ## Provided Symbol Groups
-- _still to come..._
+- [[Basics|PSG:-Basics]]
+- _more to come..._
 
 ## Note
 Grambol is published under the zlib [licence][Licence].  
