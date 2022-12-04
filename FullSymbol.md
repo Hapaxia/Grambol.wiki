@@ -42,7 +42,7 @@ First, create an instance of the final derived class:
 Then we should set its initial size (for example, 100x100):  
 `newSymbol.setSize({ 100.f, 100.f });`
 
-And then, since **FullSymbol** is derived from [Symbol] and that is derived from SFML's [sf::Transformable] class, we can perform any usual [SFML] transformations (for example, playing its top-left corner at (50, 50):  
+And then, since **FullSymbol** is derived from [Symbol] and that is derived from SFML's [sf::Transformable] class, we can perform any usual [SFML] transformations (for example, placing its top-left corner at (50, 50):  
 `newSymbol.setPosition({ 50.f, 50.f });`
 
 The only thing left to do is to draw it. Since **FullSymbol** is derived from [Symbol] and that is also derived from SFML's [sf::Drawable] class, this is simple and is done in the usual [SFML] way:  
@@ -53,7 +53,7 @@ You can "get" its current size:
 `newSymbol.getSize()`
 
 You can get info about the palette:  
-- `newSymbol.getColor(colorIndex)` - to get an [sf::Vertex] representing the colour in the palette at the specified index.
+- `newSymbol.getColor(colorIndex)` - to get an [sf::Color] representing the colour in the palette at the specified index.
 - `newSymbol.getNumberOfColors()` - to get the number of colours in the palette.
 
 You can also change the colours stored in the palette:  
