@@ -101,7 +101,8 @@ int main()
 The code above displays:  
 ![Simple Example 1](https://i.imgur.com/J8knMSy.png)
 
-
+# Advanced Example
+For a more advanced example, see [[Example-Custom-PlainSymbol|Example-Custom-PlainSymbol]]
 
 
 
