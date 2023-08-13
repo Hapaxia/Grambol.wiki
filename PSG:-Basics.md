@@ -106,3 +106,100 @@ A solid parallelogram/sheared rectangle.
 - The skew amount can be specified. _(ratio)_ `default: 0.1`
 > The parallelogram is always (if skew is a 'correct' positive value) contained within the symbol area so applying a skew modifies the length of the top and bottom edges.  
 Since the skew is a ratio, the value scales with the size. So, if you change the size of the symbol, the shape of the parallelogram is maintained, presuming the size's proportions are maintained.
+
+# "PSG: Basics" simple example:
+```CPP
+#include <Grambol.hpp>
+
+#include <SFML/Graphics.hpp>
+
+int main()
+{
+	gr::Basic<gr::Selection::Basic::Rectangle> rectangle;
+	gr::Basic<gr::Selection::Basic::Frame> frame;
+	gr::Basic<gr::Selection::Basic::RoundedRectangle> roundedRectangle;
+	gr::Basic<gr::Selection::Basic::RoundedFrame> roundedFrame;
+	gr::Basic<gr::Selection::Basic::Ellipse> ellipse;
+	gr::Basic<gr::Selection::Basic::Star> star;
+	gr::Basic<gr::Selection::Basic::RegularPolygon> regularPolygon;
+	gr::Basic<gr::Selection::Basic::Parallelogram> parallelogram;
+
+	rectangle.setSize({ 200.f, 150.f });
+	rectangle.setColor(sf::Color::White);
+	rectangle.setPosition({ 50.f, 50.f });
+
+	frame.setSize({ 50.f, 100.f });
+	frame.setColor(sf::Color::Magenta);
+	frame.setPosition({ 300.f, 50.f });
+	frame.setThickness(3.f);
+
+	roundedRectangle.setSize({ 150.f, 200.f });
+	roundedRectangle.setColor(sf::Color::Yellow);
+	roundedRectangle.setPosition({ 50.f, 300.f });
+	roundedRectangle.setCornerRadius({ 60.f, 30.f });
+
+	roundedFrame.setSize({ 100.f, 50.f });
+	roundedFrame.setColor(sf::Color::Green);
+	roundedFrame.setPosition({ 250.f, 300.f });
+	roundedFrame.setOuterCornerRadius({ 20.f, 20.f });
+	roundedFrame.setInnerCornerRadius({ 10.f, 10.f });
+
+	ellipse.setSize({ 150.f, 200.f });
+	ellipse.setColor(sf::Color::Red);
+	ellipse.setPosition({ 400.f, 50.f });
+
+	star.setSize({ 200.f, 200.f });
+	star.setColor(sf::Color::Cyan);
+	star.setPosition({ 475.f, 400.f });
+	star.setOrigin(star.getSize() / 2.f);
+	star.setNumberOfSpikes(9u);
+	star.setInnerDistanceMultiplier(0.5f);
+	star.setRotation(15.f);
+
+	regularPolygon.setSize({ 100.f, 100.f });
+	regularPolygon.setColor(sf::Color::Blue);
+	regularPolygon.setPosition({ 125.f, 300.f });
+	regularPolygon.setRotation(-90.f);
+	regularPolygon.setNumberOfEdges(3u);
+	regularPolygon.setOrigin(regularPolygon.getLocalAltFlatSide());
+	regularPolygon.setScale({ regularPolygon.getAltScaleMultiplier(), regularPolygon.getAltScaleMultiplier() });
+
+	parallelogram.setSize({ 200.f, 150.f });
+	parallelogram.setColor(sf::Color::Red);
+	parallelogram.setPosition({ 50.f, 50.f });
+	parallelogram.setSkew(-0.5f);
+	
+	sf::RenderWindow window(sf::VideoMode(600u, 540u), "Grambol Simple Example - Basics", sf::Style::Default);
+	while (window.isOpen())
+	{
+		sf::Event event;
+		while (window.pollEvent(event))
+		{
+			if (event.type == sf::Event::Closed)
+				window.close();
+			else if (event.type == sf::Event::KeyPressed && event.key.code == sf::Keyboard::Escape)
+				window.close();
+		}
+		window.clear();
+
+		window.draw(rectangle);
+		window.draw(frame);
+		window.draw(roundedRectangle);
+		window.draw(roundedFrame);
+		window.draw(ellipse);
+		window.draw(star);
+		window.draw(regularPolygon);
+		window.draw(parallelogram);
+
+		window.display();
+	}
+}
+```
+The code above displays:  
+![Simple Example](https://i.imgur.com/1ZO6y9O.png)  
+Adding anti-alias displays:  
+![Simple Example](https://i.imgur.com/8sQuGfI.png)
+
+
+
+
