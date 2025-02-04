@@ -16,8 +16,9 @@ However, it's possible that there may be other libraries that use this namespace
 Note: you can use the full namespace even if you are having no problems with naming clashes and have not done step 1, if you would prefer to do so.
 
 # SFML
-Grambol requires [SFML] v2.  
-Using the latest version is recommended and can be downloaded [here][SFML Downloads] (the official site).
+Grambol requires [SFML] v3.  
+Using the latest version is recommended and can be downloaded [here][SFML Downloads] (the official site).  
+If you are still using SFML v2, you can use the "sfml2" branch instead.
 
 Since it uses the Graphics module, you will need to link to (at least) the following libraries:  
 **sfml-graphics**, **sfml-window**, **sfml-system**  
@@ -31,7 +32,7 @@ If you are linking statically, you will need to link to the static versions (-s)
 
 
 
-[SFML]: http://www.sfml-dev.org/
-[SFML Tutorials]: http://www.sfml-dev.org/tutorials/
-[SFML Downloads]: http://www.sfml-dev.org/download.php
-[SFML FAQ]: http://www.sfml-dev.org/faq.php#build-link-static
+[SFML]: https://www.sfml-dev.org/
+[SFML Tutorials]: https://www.sfml-dev.org/tutorials/
+[SFML Downloads]: https://www.sfml-dev.org/download.php
+[SFML FAQ]: https://www.sfml-dev.org/faq/build-use/#link-static
