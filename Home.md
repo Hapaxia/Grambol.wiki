@@ -32,7 +32,7 @@ Before using, make sure you first read: [[Setup|Setup]]
 ## Note
 Grambol is published under the zlib [licence][Licence].  
 <sup>
-C++11 (or later) and [SFML] version 2 are required.  
+C++11 (or later) and [SFML] version 3 are required.  
 </sup>
 
 [SFML]: http://sfml-dev.org
