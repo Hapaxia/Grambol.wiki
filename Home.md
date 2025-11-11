@@ -26,6 +26,7 @@ Before using, make sure you first read: [[Setup|Setup]]
 
 ## Provided Symbol Groups
 - [[Basics|PSG:-Basics]]
+- [[BasicsGradient|PSG:-BasicsGradient]]
 - [[Arrows|PSG:-Arrows]]
 - _more to come..._
 
