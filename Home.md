@@ -16,6 +16,14 @@ The main base class, [[Symbol|Symbol]], is all that is required. It provides all
 > The logo was entirely created using Grambol symbols except the curve of the G and the lines in the M (those were [Selba Ward](https://github.com/Hapaxia/SelbaWard/wiki)'s [Spline](https://github.com/Hapaxia/SelbaWard/wiki/Spline)) with only some minimal image post processing.
 > All of the symbols are a part of Provided Symbol Groups that are still to come; they will all be available.
 
+> G: standard arrow [Arrow]  
+> R: 2 x pin [Icon] + heart [CardSuit]  
+> A: impossible triangle [Misc - not yet available]  
+> M: die face (value of 5) [Dots - not yet available]  
+> B: Bluetooth logo [Icon]  
+> O: radiation warning [Warning - not yet available] + ellipse [Basic] + cog [Icon]  
+> L: Braille (character is technically a 'V') [Dots - not yet available]
+
 ## IMPORTANT
 Before using, make sure you first read: [[Setup|Setup]]
 
