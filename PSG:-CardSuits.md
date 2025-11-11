@@ -43,13 +43,13 @@ A simple solid shape.
 > This shape is always 4 edges so the number of edges cannot be changed for this symbol.
 
 ## Spade
-A mathematic curve-based solid shape (similar to an upside version of the heart).
+A mathematic curve-based solid shape (similar to an upside version of the heart).  
 `triangle fan`
 > The new of edges can be customised with a minimum of 3; anything less is rounded up to 3.  
 > Note that the likelyhood of (first) a recognisable shape and (second) smooth curvature increases with a greater number of edges. An acceptable minimum amount for a "low-poly" might be 40. For a similar shape to the highest quality version, you might need at least 60.
 
 ## Club
-A mathematic curve-based solid shape.
+A mathematic curve-based solid shape.  
 `triangle fan`
 > The new of edges can be customised with a minimum of 13; anything less is rounded up to 13.  
 > Note that the likelyhood of a recognisable shape and smooth curvature increases with a greater number of edges. An acceptable minimum amount for a "low-poly" might be 30. For a similar shape to the highest quality version, you might be able to get away with less, such as 22 or 25.
