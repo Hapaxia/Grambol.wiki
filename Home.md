@@ -28,6 +28,8 @@ Before using, make sure you first read: [[Setup|Setup]]
 - [[Basics|PSG:-Basics]]
 - [[BasicsGradient|PSG:-BasicsGradient]]
 - [[Arrows|PSG:-Arrows]]
+- CardSuits
+- Icons
 - _more to come..._
 
 ## Note
