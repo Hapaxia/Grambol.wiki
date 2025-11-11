@@ -169,7 +169,7 @@ int main()
 	parallelogram.setPosition({ 50.f, 50.f });
 	parallelogram.setSkew(-0.5f);
 	
-	sf::RenderWindow window(sf::VideoMode(600u, 540u), "Grambol Simple Example - Basics", sf::Style::Default, sf::State::Windowed);
+	sf::RenderWindow window(sf::VideoMode({ 600u, 540u }), "Grambol Simple Example - Basics", sf::Style::Default, sf::State::Windowed);
 	while (window.isOpen())
 	{
 		while (const auto event{ window.pollEvent() }) if (event->is<sf::Event::Closed>()) window.close();
