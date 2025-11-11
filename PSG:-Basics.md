@@ -154,12 +154,12 @@ int main()
 	star.setOrigin(star.getSize() / 2.f);
 	star.setNumberOfSpikes(9u);
 	star.setInnerDistanceMultiplier(0.5f);
-	star.setRotation(15.f);
+	star.setRotation(sf::degrees(15.f));
 
 	regularPolygon.setSize({ 100.f, 100.f });
 	regularPolygon.setColor(sf::Color::Blue);
 	regularPolygon.setPosition({ 125.f, 300.f });
-	regularPolygon.setRotation(-90.f);
+	regularPolygon.setRotation(sf::degrees(-90.f));
 	regularPolygon.setNumberOfEdges(3u);
 	regularPolygon.setOrigin(regularPolygon.getLocalAltFlatSide());
 	regularPolygon.setScale({ regularPolygon.getAltScaleMultiplier(), regularPolygon.getAltScaleMultiplier() });
@@ -169,17 +169,10 @@ int main()
 	parallelogram.setPosition({ 50.f, 50.f });
 	parallelogram.setSkew(-0.5f);
 	
-	sf::RenderWindow window(sf::VideoMode(600u, 540u), "Grambol Simple Example - Basics", sf::Style::Default);
+	sf::RenderWindow window(sf::VideoMode(600u, 540u), "Grambol Simple Example - Basics", sf::Style::Default, sf::State::Windowed);
 	while (window.isOpen())
 	{
-		sf::Event event;
-		while (window.pollEvent(event))
-		{
-			if (event.type == sf::Event::Closed)
-				window.close();
-			else if (event.type == sf::Event::KeyPressed && event.key.code == sf::Keyboard::Escape)
-				window.close();
-		}
+		while (const auto event{ window.pollEvent() }) if (event->is<sf::Event::Closed>()) window.close();
 		window.clear();
 
 		window.draw(rectangle);
