@@ -29,7 +29,7 @@ Before using, make sure you first read: [[Setup|Setup]]
 - [[BasicsGradient|PSG:-BasicsGradient]]
 - [[Arrows|PSG:-Arrows]]
 - [[CardSuits|PSG:-CardSuits]]
-- Icons
+- [[Icons|PSG:-Icons]]
 - _more to come..._
 
 ## Note
