@@ -179,9 +179,9 @@ int main()
 ```
 <!--
 The code above displays:  
-![Simple Example](https://.png)  
+![Simple Example](https://images2.imgbox.com/1f/5d/E58x6TD3_o.png)  
 Adding anti-alias displays:  
-![Simple Example](https://.png)
+![Simple Example](https://images2.imgbox.com/bc/e9/QyBeQVmo_o.png)
 -->
 
 
