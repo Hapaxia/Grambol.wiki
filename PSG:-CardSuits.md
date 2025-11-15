@@ -100,12 +100,10 @@ int main()
 	}
 }
 ```
-<!--
 The code above displays:  
-![Simple Example](https://.png)  
+![Simple Example](https://images2.imgbox.com/3d/78/ldQAVKuP_o.png)  
 Adding anti-alias displays:  
-![Simple Example](https://.png)
--->
+![Simple Example](https://images2.imgbox.com/13/bd/SjAY3Mly_o.png)
 
 
 
