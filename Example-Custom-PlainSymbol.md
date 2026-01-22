@@ -23,8 +23,8 @@ private:
     std::size_t m_layers;
     float m_step;
 
-    virtual std::size_t priv_getNumberOfVertices() const final override { return m_layers * 4u; }
-    virtual sf::Vector2f priv_getVertexPosition(std::size_t vertexIndex) const final override
+    std::size_t priv_getNumberOfVertices() const final override { return m_layers * 4u; }
+    sf::Vector2f priv_getVertexPosition(std::size_t vertexIndex) const final override
     {
         const std::size_t corner{ vertexIndex % 4u };
         const std::size_t layer{ vertexIndex / 4u };
@@ -75,8 +75,8 @@ private:
     std::size_t m_layers;
     float m_step;
 
-    virtual std::size_t priv_getNumberOfVertices() const final override { return m_layers * 4u; }
-    virtual sf::Vector2f priv_getVertexPosition(std::size_t vertexIndex) const final override
+    std::size_t priv_getNumberOfVertices() const final override { return m_layers * 4u; }
+    sf::Vector2f priv_getVertexPosition(std::size_t vertexIndex) const final override
     {
         const std::size_t corner{ vertexIndex % 4u };
         const std::size_t layer{ vertexIndex / 4u };
