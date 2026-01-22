@@ -19,8 +19,8 @@ class NewSymbol : public gr::Symbol
 public:
     NewSymbol() : Symbol(sf::PrimitiveType::TriangleStrip) { }
 private:
-    virtual std::size_t priv_getNumberOfVertices() const final override { return 4u; }
-    virtual sf::Vertex priv_getVertex(std::size_t vertexIndex) const final override
+    std::size_t priv_getNumberOfVertices() const final override { return 4u; }
+    sf::Vertex priv_getVertex(std::size_t vertexIndex) const final override
     {
         return sf::Vertex({ static_cast<float>(vertexIndex % 2u), static_cast<float>(vertexIndex / 2u) });
     }
@@ -67,8 +67,8 @@ class NewSymbol : public gr::Symbol
 public:
     NewSymbol() : Symbol(sf::PrimitiveType::TriangleStrip) { }
 private:
-    virtual std::size_t priv_getNumberOfVertices() const final override { return 4u; }
-    virtual sf::Vertex priv_getVertex(std::size_t vertexIndex) const final override
+    std::size_t priv_getNumberOfVertices() const final override { return 4u; }
+    sf::Vertex priv_getVertex(std::size_t vertexIndex) const final override
     {
         return sf::Vertex({ static_cast<float>(vertexIndex % 2u), static_cast<float>(vertexIndex / 2u) });
     }
@@ -105,8 +105,8 @@ class NewSymbol : public gr::Symbol
 public:
     NewSymbol() : Symbol(sf::PrimitiveType::LineStrip) { }
 private:
-    virtual std::size_t priv_getNumberOfVertices() const final override { return 4u; }
-    virtual sf::Vertex priv_getVertex(std::size_t vertexIndex) const final override
+    std::size_t priv_getNumberOfVertices() const final override { return 4u; }
+    sf::Vertex priv_getVertex(std::size_t vertexIndex) const final override
     {
         return sf::Vertex({ static_cast<float>(vertexIndex % 2u), static_cast<float>(vertexIndex / 2u) });
     }
