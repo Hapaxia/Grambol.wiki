@@ -19,8 +19,8 @@ class NewSymbol : public gr::FullSymbol
 public:
     NewSymbol() : FullSymbol(sf::PrimitiveType::Triangles, { sf::Color::Red, sf::Color::Yellow }) { }
 private:
-    virtual std::size_t priv_getNumberOfVertices() const final override { return 6u; }
-    virtual sf::Vertex priv_getVertex(std::size_t vertexIndex) const final override
+    std::size_t priv_getNumberOfVertices() const final override { return 6u; }
+    sf::Vertex priv_getVertex(std::size_t vertexIndex) const final override
     {
         return sf::Vertex({ static_cast<float>(vertexIndex % 2u), vertexIndex == 2u ? 1.f : static_cast<float>(vertexIndex / 4u) }, vertexIndex < 3u ? getColor(0u) : getColor(1u));
     }
@@ -74,8 +74,8 @@ class NewSymbol : public gr::FullSymbol
 public:
     NewSymbol() : FullSymbol(sf::PrimitiveType::Triangles, { sf::Color::Red, sf::Color::Yellow }) { }
 private:
-    virtual std::size_t priv_getNumberOfVertices() const final override { return 6u; }
-    virtual sf::Vertex priv_getVertex(std::size_t vertexIndex) const final override
+    std::size_t priv_getNumberOfVertices() const final override { return 6u; }
+    sf::Vertex priv_getVertex(std::size_t vertexIndex) const final override
     {
         return sf::Vertex({ static_cast<float>(vertexIndex % 2u), vertexIndex == 2u ? 1.f : static_cast<float>(vertexIndex / 4u) }, vertexIndex < 3u ? getColor(0u) : getColor(1u));
     }
