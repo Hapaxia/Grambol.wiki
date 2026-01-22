@@ -18,8 +18,8 @@ class NewSymbol : public gr::PlainSymbol
 public:
     NewSymbol() : PlainSymbol(sf::PrimitiveType::LineStrip) { }
 private:
-    virtual std::size_t priv_getNumberOfVertices() const final override { return 4u; }
-    virtual sf::Vector2f priv_getVertexPosition(std::size_t vertexIndex) const final override
+    std::size_t priv_getNumberOfVertices() const final override { return 4u; }
+    sf::Vector2f priv_getVertexPosition(std::size_t vertexIndex) const final override
     {
         return{ static_cast<float>(vertexIndex % 2u), static_cast<float>(vertexIndex / 2u) };
     }
@@ -71,8 +71,8 @@ class NewSymbol : public gr::PlainSymbol
 public:
     NewSymbol() : PlainSymbol(sf::PrimitiveType::LineStrip) { }
 private:
-    virtual std::size_t priv_getNumberOfVertices() const final override { return 4u; }
-    virtual sf::Vector2f priv_getVertexPosition(std::size_t vertexIndex) const final override
+    std::size_t priv_getNumberOfVertices() const final override { return 4u; }
+    sf::Vector2f priv_getVertexPosition(std::size_t vertexIndex) const final override
     {
         return{ static_cast<float>(vertexIndex % 2u), static_cast<float>(vertexIndex / 2u) };
     }
